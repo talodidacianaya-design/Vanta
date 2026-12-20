@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:elytra": 1,
+      "minecraft:firework_rocket": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1656,
+      "minecraft:total_world_time": 1859,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 23124,
+      "minecraft:play_time": 1656,
+      "minecraft:time_since_death": 1656,
+      "minecraft:aviate_one_cm": 45147,
+      "minecraft:drop": 2
+    }
+  },
+  "DataVersion": 5023
+}

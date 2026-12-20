@@ -1,0 +1,25 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:old_growth_pine_taiga": "2026-12-19 12:39:11 +0100",
+      "minecraft:forest": "2026-12-19 12:38:06 +0100",
+      "minecraft:taiga": "2026-12-19 12:39:16 +0100",
+      "minecraft:river": "2026-12-19 12:39:18 +0100",
+      "minecraft:old_growth_spruce_taiga": "2026-12-19 12:38:46 +0100"
+    },
+    "done": false
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-19 12:38:05 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-19 12:38:05 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

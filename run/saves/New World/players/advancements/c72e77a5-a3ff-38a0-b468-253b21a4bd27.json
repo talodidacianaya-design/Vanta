@@ -1,0 +1,29 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-12-19 11:41:35 +0100",
+      "minecraft:forest": "2026-12-19 11:40:51 +0100",
+      "minecraft:taiga": "2026-12-19 11:40:06 +0100",
+      "minecraft:ocean": "2026-12-19 11:41:19 +0100",
+      "minecraft:sunflower_plains": "2026-12-19 11:41:31 +0100",
+      "minecraft:river": "2026-12-19 11:40:57 +0100",
+      "minecraft:meadow": "2026-12-19 11:41:59 +0100",
+      "minecraft:stony_shore": "2026-12-19 11:40:59 +0100",
+      "minecraft:plains": "2026-12-19 11:41:00 +0100"
+    },
+    "done": false
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-19 11:40:22 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-19 11:40:05 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

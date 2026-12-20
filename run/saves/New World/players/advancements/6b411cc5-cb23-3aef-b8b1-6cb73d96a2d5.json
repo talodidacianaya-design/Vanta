@@ -1,0 +1,22 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-12-19 12:43:56 +0100",
+      "minecraft:river": "2026-12-19 12:44:14 +0100"
+    },
+    "done": false
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-19 12:43:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-19 12:43:55 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

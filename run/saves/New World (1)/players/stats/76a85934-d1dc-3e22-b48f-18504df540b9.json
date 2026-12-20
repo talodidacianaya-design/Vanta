@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2703,
+      "minecraft:walk_one_cm": 20622,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 3,
+      "minecraft:damage_dealt": 240,
+      "minecraft:play_time": 2703,
+      "minecraft:jump": 85,
+      "minecraft:time_since_death": 2703,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 2308,
+      "minecraft:fall_one_cm": 1120,
+      "minecraft:total_world_time": 2724,
+      "minecraft:fly_one_cm": 6164
+    },
+    "minecraft:dropped": {
+      "minecraft:wheat_seeds": 1,
+      "minecraft:gray_wool": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:brown_wool": 5,
+      "minecraft:wheat_seeds": 1,
+      "minecraft:mutton": 5,
+      "minecraft:gray_wool": 4
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 3
+    },
+    "minecraft:used": {
+      "minecraft:gray_wool": 2,
+      "minecraft:brown_wool": 3
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 24,
+      "minecraft:tall_grass": 8,
+      "minecraft:gray_wool": 2,
+      "minecraft:brown_wool": 3
+    }
+  },
+  "DataVersion": 5023
+}

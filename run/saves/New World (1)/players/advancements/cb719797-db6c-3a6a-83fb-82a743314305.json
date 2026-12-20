@@ -1,0 +1,17 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-12-19 12:54:12 +0100",
+      "minecraft:savanna": "2026-12-19 12:53:57 +0100",
+      "minecraft:plains": "2026-12-19 12:54:09 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-19 12:53:56 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

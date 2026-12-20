@@ -1,0 +1,13 @@
+
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.vanta.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "VantaInventoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

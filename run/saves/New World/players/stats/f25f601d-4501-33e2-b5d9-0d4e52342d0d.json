@@ -1,0 +1,12 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 52,
+      "minecraft:total_world_time": 100,
+      "minecraft:walk_on_water_one_cm": 116,
+      "minecraft:play_time": 52,
+      "minecraft:time_since_death": 52
+    }
+  },
+  "DataVersion": 5023
+}

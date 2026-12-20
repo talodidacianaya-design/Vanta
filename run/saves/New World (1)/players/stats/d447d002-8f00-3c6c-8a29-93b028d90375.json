@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_furnace": 1,
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:open_chest": 2,
+      "minecraft:time_since_rest": 903,
+      "minecraft:walk_one_cm": 147,
+      "minecraft:total_world_time": 930,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 488,
+      "minecraft:play_time": 903,
+      "minecraft:time_since_death": 903
+    },
+    "minecraft:used": {
+      "minecraft:crafting_table": 1,
+      "minecraft:chest": 2,
+      "minecraft:furnace": 1
+    }
+  },
+  "DataVersion": 5023
+}

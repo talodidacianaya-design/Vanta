@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2842,
+      "minecraft:walk_one_cm": 249,
+      "minecraft:total_world_time": 2945,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 2305,
+      "minecraft:play_time": 2842,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 2842,
+      "minecraft:aviate_one_cm": 348915
+    },
+    "minecraft:used": {
+      "minecraft:elytra": 1,
+      "minecraft:firework_rocket": 65
+    }
+  },
+  "DataVersion": 5023
+}
